@@ -1,0 +1,15 @@
+# Generated output and local music captions
+/output/
+/Music-Caption/
+
+# Installed dependencies
+/node_modules/
+
+# Local environment variables (keep shareable examples)
+.env
+.env.*
+!.env.example
+
+# Logs and macOS metadata
+*.log
+.DS_Store
